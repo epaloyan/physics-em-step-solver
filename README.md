@@ -37,7 +37,7 @@ Then ask Claude (in a session in this folder) to republish `dist/index.html` to 
 
 ## Usage logs
 
-When the shared page is opened signed in as its owner, it saves short records of what happens (searches that found nothing, Find presses and how they turned out, samples, practice problems and quizzes opened, hints, Try it first, Check yours and Recent problems) to the artifact's database, in an `events` collection only the owner can read. Classmates trying the app on the owner's laptop or phone are logged; anyone else, and the local copy, are not. To review them, ask Claude in this folder to summarize the logs.
+When the shared page is opened signed in as its owner, it saves short records of what happens (searches that found nothing, Find presses and how they turned out, samples, practice problems and quizzes opened, hints, Try it first, Check yours and Recent problems) to the artifact's database, in an `events` collection only the owner can read. People trying the app on the owner's laptop or phone are logged; anyone else, and the local copy, are not. To review them, ask Claude in this folder to summarize the logs.
 
 ## Code layout
 
